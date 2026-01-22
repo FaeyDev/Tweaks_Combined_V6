@@ -1,0 +1,20 @@
+# Enable force 4x msaa by default (it will show up in dev options as disabled, but it is in fact enabled)
+debug.egl.force_msaa=true
+
+debug.sf.hw=1
+debug.egl.hw=1
+
+# Set default renderer to Vulkan Skia
+ro.hwui.use_vulkan=true
+
+# Disable debugging, thanks to @zaidannn7 and his project Disable Unnecessary Things for this part. 
+debug.mdpcomp.logs=0
+ro.logd.size=0
+ro.logd.size.stats=0
+log.tag.stats_log=0
+logd.logpersistd.enable=false
+persist.vendor.verbose_logging_enabled=false
+debug.atrace.tags.enableflags=0
+persist.traced.enable=0
+logd.statistics=0
+debug.atrace.tags.enableflags=0

@@ -1,0 +1,6 @@
+id=tweaks
+name=Tweaks Combined
+version=v6
+versionCode=6
+author=Konstantin
+description=Tweaks kernel tunables, dev options and some build.prop entrys to improve rendering and decrease latency. Also decreases boot time and disables debugging. 
